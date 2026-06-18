@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MORBEUS — FW/25 Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor-dot"></div>
+
+<!-- ─── WhatsApp icon SVG (reusable) ─── -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wa-icon" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ─── Announcement bar ─── -->
+<div class="announce">
+  <div class="announce-track">
+    <span data-i18n="announce.m1">FW/25 Archive — Released 11.14</span>
+    <span data-i18n="announce.m2">Order via WhatsApp — Fast response</span>
+    <span data-i18n="announce.m3">Complimentary shipping over $250</span>
+    <span data-i18n="announce.m4">Member early access — Open Now</span>
+    <span data-i18n="announce.m1">FW/25 Archive — Released 11.14</span>
+    <span data-i18n="announce.m2">Order via WhatsApp — Fast response</span>
+    <span data-i18n="announce.m3">Complimentary shipping over $250</span>
+    <span data-i18n="announce.m4">Member early access — Open Now</span>
+  </div>
+</div>
+
+<!-- ─── Nav ─── -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-links">
+      <a href="#shop" data-cursor-hover data-i18n="nav.shop">Shop</a>
+      <a href="#lookbook" data-cursor-hover data-i18n="nav.lookbook">Lookbook</a>
+      <a href="#archive" data-cursor-hover data-i18n="nav.archive">Archive</a>
+      <a href="#doctrine" data-cursor-hover data-i18n="nav.doctrine">Doctrine</a>
+    </div>
+    <div class="nav-logo">MORBEUS<span class="dot"></span></div>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en" data-cursor-hover>EN</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="id" data-cursor-hover>ID</button>
+      </div>
+      <a href="https://wa.me/6282314948090" target="_blank" rel="noopener" class="nav-wa" data-cursor-hover>
+        <svg><use href="#wa-icon"/></svg>
+        <span data-i18n="nav.whatsapp">WhatsApp</span>
+      </a>
+      <a href="#" data-cursor-hover>
+        <span data-i18n="nav.bag">Bag</span>
+        <span class="nav-cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="hero-image">
+    <img src="https://picsum.photos/seed/morbeus-hero-figure/1800/2200" alt="Morbeus FW/25 hero look">
+  </div>
+  <div class="hero-content">
+    <div class="hero-meta">
+      <div class="hero-meta-block">
+        <span class="label bright" data-i18n="hero.col">Collection 03</span>
+        <span class="label" data-i18n="hero.season">Fall / Winter 2025</span>
+      </div>
+      <div class="hero-meta-block right">
+        <span class="label bright" data-i18n="hero.released">Released</span>
+        <span class="label">11.14.25 — 09:00 GMT</span>
+      </div>
+    </div>
+    <div class="hero-title-wrap">
+      <h1 class="hero-title" id="hero-title">MORBEUS</h1>
+    </div>
+    <div class="hero-bottom">
+      <p class="hero-tagline" data-i18n="hero.tagline">A study in weight, drape, and silhouette — built for the long archive, not the short season.</p>
+      <a href="#shop" class="hero-cta" data-cursor-hover>
+        <span data-i18n="hero.cta">Enter the archive</span>
+        <span class="arrow">→</span>
+      </a>
+      <div class="hero-scroll" data-i18n="hero.scroll">Scroll to explore</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Marquee strip ─── -->
+<div class="strip">
+  <div class="strip-track">
+    <span class="strip-item">FW/25 <span class="star">✦</span></span>
+    <span class="strip-item outline" data-i18n="strip.archive">Archive</span>
+    <span class="strip-item" data-i18n="strip.doctrine">Doctrine</span>
+    <span class="strip-item outline"><span class="star">✦</span> Morbeus</span>
+    <span class="strip-item" data-i18n="strip.weight">Weight</span>
+    <span class="strip-item outline" data-i18n="strip.drape">Drape</span>
+    <span class="strip-item" data-i18n="strip.silhouette">Silhouette <span class="star">✦</span></span>
+    <span class="strip-item outline" data-i18n="strip.restraint">Restraint</span>
+    <span class="strip-item">FW/25 <span class="star">✦</span></span>
+    <span class="strip-item outline" data-i18n="strip.archive">Archive</span>
+    <span class="strip-item" data-i18n="strip.doctrine">Doctrine</span>
+    <span class="strip-item outline"><span class="star">✦</span> Morbeus</span>
+    <span class="strip-item" data-i18n="strip.weight">Weight</span>
+    <span class="strip-item outline" data-i18n="strip.drape">Drape</span>
+    <span class="strip-item" data-i18n="strip.silhouette">Silhouette <span class="star">✦</span></span>
+    <span class="strip-item outline" data-i18n="strip.restraint">Restraint</span>
+  </div>
+</div>
+
+<!-- ─── New Arrivals ─── -->
+<section class="section" id="shop">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-num" data-i18n="shop.sec_num">/ 01 — Selection</span>
+      <h2 class="section-title reveal" data-i18n="shop.title">New Arrivals</h2>
+      <span class="section-aside" data-i18n="shop.aside">FW/25 — 24 pieces</span>
+    </div>
+
+    <div class="products">
+      <!-- Product 1 -->
+      <div class="product" data-cursor-hover>
+        <div class="product-media">
+          <span class="product-tag ember" data-i18n="shop.tag_new">New</span>
+          <img src="https://z-cdn-media.chatglm.cn/files/bbea16df-c9d1-45cf-a8c8-07908ed563e7.png?auth_key=1881772301-42a1fa6323bb4de682185a80fea8693a-0-37ff39885be3067eb3ccb57738bf70f1" alt="Stand-Collar Zip Jacket">
+          <a href="#" class="product-quick" data-cursor-hover data-product-key="products.p1_name">
+            <svg><use href="#wa-icon"/></svg>
+            <span data-i18n="shop.cta_wa">Order via WhatsApp</span>
+          </a>
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="product-name" data-i18n="products.p1_name">Stand-Collar Zip Jacket</div>
+            <div class="product-sub" data-i18n="products.p1_sub">Black — Gold Print</div>
+          </div>
+          <div class="product-price">$385</div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product" data-cursor-hover>
+        <div class="product-media">
+          <span class="product-tag ember" data-i18n="shop.tag_new">New</span>
+          <img src="https://z-cdn-media.chatglm.cn/files/14bcb834-4d47-4eda-83cd-a5ed180670c6.png?auth_key=1881772301-43e570189cf243ff94c8ac71dfa4c6dd-0-15a260a18756064efdd2b56fb76acd81" alt="Hooded Zip Jacket">
+          <a href="#" class="product-quick" data-cursor-hover data-product-key="products.p2_name">
+            <svg><use href="#wa-icon"/></svg>
+            <span data-i18n="shop.cta_wa">Order via WhatsApp</span>
+          </a>
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="product-name" data-i18n="products.p2_name">Hooded Zip Jacket</div>
+            <div class="product-sub" data-i18n="products.p2_sub">Black — White Print</div>
+          </div>
+          <div class="product-price">$310</div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product" data-cursor-hover>
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/morbeus-cargo-sand/800/1066" alt="Asymmetric Cargo">
+          <a href="#" class="product-quick" data-cursor-hover data-product-key="products.p3_name">
+            <svg><use href="#wa-icon"/></svg>
+            <span data-i18n="shop.cta_wa">Order via WhatsApp</span>
+          </a>
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="product-name" data-i18n="products.p3_name">Asymmetric Cargo</div>
+            <div class="product-sub" data-i18n="products.p3_sub">Sand — Ripstop Cotton</div>
+          </div>
+          <div class="product-price">$320</div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product" data-cursor-hover>
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/morbeus-trench-earth/800/1066" alt="Structured Trench">
+          <a href="#" class="product-quick" data-cursor-hover data-product-key="products.p4_name">
+            <svg><use href="#wa-icon"/></svg>
+            <span data-i18n="shop.cta_wa">Order via WhatsApp</span>
+          </a>
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="product-name" data-i18n="products.p4_name">Structured Trench</div>
+            <div class="product-sub" data-i18n="products.p4_sub">Earth — Waxed Canvas</div>
+          </div>
+          <div class="product-price">$680</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Cube showcase ─── -->
+<section class="cube-section">
+  <div class="cube-grid">
+    <div class="cube-text reveal">
+      <span class="label ember" data-i18n="cube.sec_num">/ 02 — Six Looks</span>
+      <h2 data-i18n="cube.h2">Six looks from the <span class="ember">archive</span>, in your hand.</h2>
+      <p data-i18n="cube.p1">The FW/25 archive is built around six anchor looks — each one a complete silhouette study. Drag the cube to rotate through them. Every face is a piece of the doctrine: weight, drape, line, restraint.</p>
+      <p data-i18n="cube.p2">Photography by the Morbeus studio. Garments cut in Porto, finished in Kyoto.</p>
+      <div class="cube-instructions">
+        <div><span data-i18n="cube.drag">Drag</span><span data-i18n="cube.rotate">Rotate cube</span></div>
+        <div><span data-i18n="cube.release">Release</span><span data-i18n="cube.auto">Auto-spin resumes</span></div>
+        <div><span data-i18n="cube.faces">6 faces</span><span data-i18n="cube.looks">FW/25 looks</span></div>
+      </div>
+    </div>
+    <div class="cube-stage" id="cube-stage">
+      <div class="cube-corner tl"></div>
+      <div class="cube-corner tr"></div>
+      <div class="cube-corner bl"></div>
+      <div class="cube-corner br"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Manifesto ─── -->
+<section class="manifesto">
+  <div class="manifesto-grid">
+    <div class="manifesto-left">
+      <span class="label ember" data-i18n="manifesto.sec_num">/ 03 — Doctrine</span>
+      <h2 class="reveal" data-i18n="manifesto.h2">Weight over surface. Drape over decoration.</h2>
+      <div class="meta">
+        <div><span data-i18n="manifesto.founded">Founded</span>2021 — Porto</div>
+        <div><span data-i18n="manifesto.releases">Releases</span><span data-i18n="manifesto.releases_val">03 per year</span></div>
+        <div><span data-i18n="manifesto.production">Production</span>Porto / Kyoto</div>
+      </div>
+    </div>
+    <div class="manifesto-right">
+      <div class="manifesto-block reveal">
+        <span class="num">01</span>
+        <h3 data-i18n="manifesto.b1_h">No seasons. Only archive.</h3>
+        <p data-i18n="manifesto.b1_p">Morbeus releases three collections a year. Each one enters the permanent archive — nothing is discounted, nothing is retired. The piece you buy today is the piece we'll still be cutting in 2030.</p>
+      </div>
+      <div class="manifesto-image reveal">
+        <img src="https://picsum.photos/seed/morbeus-manifesto-detail/900/1125" alt="Garment detail">
+      </div>
+      <div class="manifesto-block reveal">
+        <span class="num">02</span>
+        <h3 data-i18n="manifesto.b2_h">Heavy cloth, locked seams.</h3>
+        <p data-i18n="manifesto.b2_p">We work in 480 GSM fleece, 320 GSM jersey, waxed canvas at 14 oz. Seams are flatlocked or triple-stitched. Hardware is solid brass, sourced from a single foundry in Birmingham.</p>
+      </div>
+      <div class="manifesto-block reveal">
+        <span class="num">03</span>
+        <h3 data-i18n="manifesto.b3_h">No logos. Only silhouette.</h3>
+        <p data-i18n="manifesto.b3_p">You won't find a wordmark on the outside of a Morbeus garment. The cut is the signature. The weight is the proof. If you know, you know — and if you don't, the piece still works.</p>
+      </div>
+      <div class="manifesto-image reveal">
+        <img src="https://picsum.photos/seed/morbeus-manifesto-portrait/900/1125" alt="Studio portrait">
+      </div>
+      <div class="manifesto-block reveal">
+        <span class="num">04</span>
+        <h3 data-i18n="manifesto.b4_h">Built to outlast the trend cycle.</h3>
+        <p data-i18n="manifesto.b4_p">Every garment is graded for shrinkage over 50 washes. Patterns are revisited annually. If a piece fails within five years, we repair it — no questions, no receipt, no fee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Doctrine / Globe ─── -->
+<section class="doctrine" id="doctrine">
+  <div class="doctrine-inner">
+    <div class="doctrine-left">
+      <span class="label ember" data-i18n="doctrine.sec_num">/ 04 — Lexicon</span>
+      <h2 class="reveal" data-i18n="doctrine.h2">Six words we <span class="ember">cut</span> by.</h2>
+      <p data-i18n="doctrine.p1">Every Morbeus piece is measured against six principles. Not slogans — tools. If a garment can't answer all six, it doesn't leave the studio.</p>
+      <p data-i18n="doctrine.p2">Drape. Weight. Silhouette. Restraint. Archive. Doctrine. The words rotate beside you — slow, patient, the way we work.</p>
+      <div class="signature">
+        Studio Morbeus<span>Porto — Kyoto — Birmingham</span>
+      </div>
+    </div>
+    <div class="doctrine-right">
+      <div class="globe-stage">
+        <div class="globe" id="globe">
+          <div class="globe-center"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Lookbook ─── -->
+<section class="lookbook" id="lookbook">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-num" data-i18n="lookbook.sec_num">/ 05 — Lookbook</span>
+      <h2 class="section-title reveal" data-i18n="lookbook.title">FW/25 — In Frame</h2>
+      <span class="section-aside" data-i18n="lookbook.aside">Photographed in Porto</span>
+    </div>
+
+    <div class="lookbook-grid">
+      <div class="look look-1" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-01/900/1125" alt="Look 01">
+        <div class="look-caption">
+          <span class="num">/ 01</span>
+          <span class="name" data-i18n="lookbook.l1">Heavyweight Hoodie<br>+ Wide Trouser</span>
+        </div>
+      </div>
+      <div class="look look-2" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-02/1400/1000" alt="Look 02">
+        <div class="look-caption">
+          <span class="num">/ 02</span>
+          <span class="name" data-i18n="lookbook.l2">Structured Trench<br>Earth — Waxed Canvas</span>
+        </div>
+      </div>
+      <div class="look look-3" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-03/800/1066" alt="Look 03">
+        <div class="look-caption">
+          <span class="num">/ 03</span>
+          <span class="name" data-i18n="lookbook.l3">Boxy Tee<br>Washed Black</span>
+        </div>
+      </div>
+      <div class="look look-4" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-04/800/1066" alt="Look 04">
+        <div class="look-caption">
+          <span class="num">/ 04</span>
+          <span class="name" data-i18n="lookbook.l4">Knit Balaclava<br>Charcoal Wool</span>
+        </div>
+      </div>
+      <div class="look look-5" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-05/800/1066" alt="Look 05">
+        <div class="look-caption">
+          <span class="num">/ 05</span>
+          <span class="name" data-i18n="lookbook.l5">Asymmetric Cargo<br>Sand — Ripstop</span>
+        </div>
+      </div>
+      <div class="look look-6" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-06/1400/1000" alt="Look 06">
+        <div class="look-caption">
+          <span class="num">/ 06</span>
+          <span class="name" data-i18n="lookbook.l6">Archive Overcoat<br>Bone — 640 GSM</span>
+        </div>
+      </div>
+      <div class="look look-7" data-look>
+        <img src="https://picsum.photos/seed/morbeus-look-07/900/1125" alt="Look 07">
+        <div class="look-caption">
+          <span class="num">/ 07</span>
+          <span class="name" data-i18n="lookbook.l7">Layered Silhouette<br>Full Archive Set</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Collections ─── -->
+<section class="collections" id="archive">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-num" data-i18n="collections.sec_num">/ 06 — Archive</span>
+      <h2 class="section-title reveal" data-i18n="collections.title">Collections</h2>
+      <span class="section-aside" data-i18n="collections.aside">Three open — One upcoming</span>
+    </div>
+
+    <div class="collections-grid">
+      <a href="#" class="collection" data-cursor-hover>
+        <img src="https://picsum.photos/seed/morbeus-collection-fw25/900/1200" alt="FW/25 Archive">
+        <div class="collection-content">
+          <div class="collection-top">
+            <span class="label" data-i18n="collections.c1_l">Current</span>
+            <span class="collection-count" data-i18n="collections.c1_c">24 pieces</span>
+          </div>
+          <div class="collection-bottom">
+            <h3 data-i18n="collections.c1_h">FW/25<br>Archive</h3>
+            <span class="collection-cta"><span data-i18n="collections.c1_cta">Enter</span> <span class="arrow">→</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="collection" data-cursor-hover>
+        <img src="https://picsum.photos/seed/morbeus-collection-essentials/900/1200" alt="Essentials">
+        <div class="collection-content">
+          <div class="collection-top">
+            <span class="label" data-i18n="collections.c2_l">Permanent</span>
+            <span class="collection-count" data-i18n="collections.c2_c">18 pieces</span>
+          </div>
+          <div class="collection-bottom">
+            <h3 data-i18n="collections.c2_h">Essentials<br>01–18</h3>
+            <span class="collection-cta"><span data-i18n="collections.c2_cta">Enter</span> <span class="arrow">→</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="collection" data-cursor-hover>
+        <img src="https://picsum.photos/seed/morbeus-collection-objects/900/1200" alt="Objects">
+        <div class="collection-content">
+          <div class="collection-top">
+            <span class="label" data-i18n="collections.c3_l">Release 02.26</span>
+            <span class="collection-count" data-i18n="collections.c3_c">12 pieces</span>
+          </div>
+          <div class="collection-bottom">
+            <h3 data-i18n="collections.c3_h">Objects<br>/ Accessories</h3>
+            <span class="collection-cta"><span data-i18n="collections.c3_cta">Notify me</span> <span class="arrow">→</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Newsletter ─── -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <span class="label ember" data-i18n="newsletter.sec_num">/ 07 — Membership</span>
+    <h2 class="reveal" data-i18n="newsletter.h2">Join the <span class="ember">archive</span> list.</h2>
+    <p data-i18n="newsletter.p">One email per release. Early access to FW/25 — 48 hours before public launch. No newsletter, no offers, no noise.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent=currentLang==='en'?'Confirmed ✓':'Dikonfirmasi ✓';">
+      <input type="email" placeholder="your@email" required>
+      <button type="submit" data-cursor-hover><span data-i18n="newsletter.btn">Subscribe →</span></button>
+    </form>
+    <div class="newsletter-note" data-i18n="newsletter.note">No spam — Unsubscribe anytime</div>
+
+    <div class="newsletter-wa">
+      <div class="newsletter-wa-label" data-i18n="newsletter.wa_label">Or order directly via WhatsApp</div>
+      <a href="https://wa.me/6282314948090" target="_blank" rel="noopener" class="newsletter-wa-btn" data-cursor-hover>
+        <svg><use href="#wa-icon"/></svg>
+        <span data-i18n="newsletter.wa_btn">Chat with Morbeus</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand-col">
+      <div class="footer-brand">MORBEUS<span class="dot"></span></div>
+      <p class="footer-tagline" data-i18n="footer.tagline">A small studio building a long archive. Weight, drape, and silhouette — cut in Porto, finished in Kyoto.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.h_shop">Shop</h4>
+      <ul>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_shop1">FW/25 Archive</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_shop2">Essentials</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_shop3">Objects</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_shop4">Gift Card</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.h_studio">Studio</h4>
+      <ul>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_studio1">Doctrine</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_studio2">Production</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_studio3">Repair Program</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_studio4">Press</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.h_support">Support</h4>
+      <ul>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_support1">Shipping</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_support2">Returns</a></li>
+        <li><a href="#" data-cursor-hover data-i18n="footer.l_support3">Size Guide</a></li>
+        <li><a href="https://wa.me/6282314948090" target="_blank" rel="noopener" class="wa-link" data-cursor-hover>
+          <svg><use href="#wa-icon"/></svg>
+          <span data-i18n="footer.l_support4">WhatsApp</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.h_connect">Connect</h4>
+      <ul>
+        <li><a href="#" data-cursor-hover>Instagram</a></li>
+        <li><a href="#" data-cursor-hover>TikTok</a></li>
+        <li><a href="#" data-cursor-hover>Spotify</a></li>
+        <li><a href="https://wa.me/6282314948090" target="_blank" rel="noopener" class="wa-link" data-cursor-hover>
+          <svg><use href="#wa-icon"/></svg>
+          <span>+62 823-1494-8090</span>
+        </a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="left">
+      <span>© 2025 Morbeus Studio — Porto</span>
+      <a href="#" data-cursor-hover data-i18n="footer.privacy">Privacy</a>
+      <a href="#" data-cursor-hover data-i18n="footer.terms">Terms</a>
+      <a href="#" data-cursor-hover data-i18n="footer.cookies">Cookies</a>
+    </div>
+    <div>VAT PT503829110 — Cut & Sewn in EU / JP</div>
+  </div>
+</footer>
+
+<!-- ─── Floating WhatsApp button ─── -->
+<a href="https://wa.me/6282314948090" target="_blank" rel="noopener" class="wa-float" id="wa-float" data-cursor-hover>
+  <span class="wa-float-tooltip" data-i18n="wa.float_tooltip">Order via WhatsApp</span>
+  <span class="wa-float-btn">
+    <svg><use href="#wa-icon"/></svg>
+  </span>
+</a>
+
+<!-- ─── Scripts ─── -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.13/dist/lenis.min.js"></script>
+<script type="importmap">
+  { "imports": { "three": "https://unpkg.com/three@0.183/build/three.module.js" } }
+</script>
+<script type="module" src="script.js"></script>
+
+</body>
+      </html>
