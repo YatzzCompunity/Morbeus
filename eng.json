@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "lookbook": "Lookbook",
+    "archive": "Archive",
+    "doctrine": "Doctrine",
+    "bag": "Bag",
+    "whatsapp": "WhatsApp"
+  },
+  "announce": {
+    "m1": "FW/25 Archive — Released 11.14",
+    "m2": "Order via WhatsApp — Fast response",
+    "m3": "Complimentary shipping over $250",
+    "m4": "Member early access — Open Now"
+  },
+  "hero": {
+    "col": "Collection 03",
+    "season": "Fall / Winter 2025",
+    "released": "Released",
+    "tagline": "A study in weight, drape, and silhouette — built for the long archive, not the short season.",
+    "cta": "Enter the archive",
+    "scroll": "Scroll to explore"
+  },
+  "strip": {
+    "archive": "Archive",
+    "doctrine": "Doctrine",
+    "weight": "Weight",
+    "drape": "Drape",
+    "silhouette": "Silhouette",
+    "restraint": "Restraint"
+  },
+  "shop": {
+    "sec_num": "/ 01 — Selection",
+    "title": "New Arrivals",
+    "aside": "FW/25 — 24 pieces",
+    "tag_new": "New",
+    "cta_wa": "Order via WhatsApp"
+  },
+  "products": {
+    "p1_name": "Stand-Collar Zip Jacket",
+    "p1_sub": "Black — Gold Print",
+    "p2_name": "Hooded Zip Jacket",
+    "p2_sub": "Black — White Print",
+    "p3_name": "Asymmetric Cargo",
+    "p3_sub": "Sand — Ripstop Cotton",
+    "p4_name": "Structured Trench",
+    "p4_sub": "Earth — Waxed Canvas"
+  },
+  "cube": {
+    "sec_num": "/ 02 — Six Looks",
+    "h2": "Six looks from the <span class='ember'>archive</span>, in your hand.",
+    "p1": "The FW/25 archive is built around six anchor looks — each one a complete silhouette study. Drag the cube to rotate through them. Every face is a piece of the doctrine: weight, drape, line, restraint.",
+    "p2": "Photography by the Morbeus studio. Garments cut in Porto, finished in Kyoto.",
+    "drag": "Drag",
+    "rotate": "Rotate cube",
+    "release": "Release",
+    "auto": "Auto-spin resumes",
+    "faces": "6 faces",
+    "looks": "FW/25 looks"
+  },
+  "manifesto": {
+    "sec_num": "/ 03 — Doctrine",
+    "h2": "Weight over surface. Drape over decoration.",
+    "founded": "Founded",
+    "releases": "Releases",
+    "releases_val": "03 per year",
+    "production": "Production",
+    "b1_h": "No seasons. Only archive.",
+    "b1_p": "Morbeus releases three collections a year. Each one enters the permanent archive — nothing is discounted, nothing is retired. The piece you buy today is the piece we'll still be cutting in 2030.",
+    "b2_h": "Heavy cloth, locked seams.",
+    "b2_p": "We work in 480 GSM fleece, 320 GSM jersey, waxed canvas at 14 oz. Seams are flatlocked or triple-stitched. Hardware is solid brass, sourced from a single foundry in Birmingham.",
+    "b3_h": "No logos. Only silhouette.",
+    "b3_p": "You won't find a wordmark on the outside of a Morbeus garment. The cut is the signature. The weight is the proof. If you know, you know — and if you don't, the piece still works.",
+    "b4_h": "Built to outlast the trend cycle.",
+    "b4_p": "Every garment is graded for shrinkage over 50 washes. Patterns are revisited annually. If a piece fails within five years, we repair it — no questions, no receipt, no fee."
+  },
+  "doctrine": {
+    "sec_num": "/ 04 — Lexicon",
+    "h2": "Six words we <span class='ember'>cut</span> by.",
+    "p1": "Every Morbeus piece is measured against six principles. Not slogans — tools. If a garment can't answer all six, it doesn't leave the studio.",
+    "p2": "Drape. Weight. Silhouette. Restraint. Archive. Doctrine. The words rotate beside you — slow, patient, the way we work."
+  },
+  "lookbook": {
+    "sec_num": "/ 05 — Lookbook",
+    "title": "FW/25 — In Frame",
+    "aside": "Photographed in Porto",
+    "l1": "Heavyweight Hoodie<br>+ Wide Trouser",
+    "l2": "Structured Trench<br>Earth — Waxed Canvas",
+    "l3": "Boxy Tee<br>Washed Black",
+    "l4": "Knit Balaclava<br>Charcoal Wool",
+    "l5": "Asymmetric Cargo<br>Sand — Ripstop",
+    "l6": "Archive Overcoat<br>Bone — 640 GSM",
+    "l7": "Layered Silhouette<br>Full Archive Set"
+  },
+  "collections": {
+    "sec_num": "/ 06 — Archive",
+    "title": "Collections",
+    "aside": "Three open — One upcoming",
+    "c1_l": "Current",
+    "c1_c": "24 pieces",
+    "c1_h": "FW/25<br>Archive",
+    "c1_cta": "Enter",
+    "c2_l": "Permanent",
+    "c2_c": "18 pieces",
+    "c2_h": "Essentials<br>01–18",
+    "c2_cta": "Enter",
+    "c3_l": "Release 02.26",
+    "c3_c": "12 pieces",
+    "c3_h": "Objects<br>/ Accessories",
+    "c3_cta": "Notify me"
+  },
+  "newsletter": {
+    "sec_num": "/ 07 — Membership",
+    "h2": "Join the <span class='ember'>archive</span> list.",
+    "p": "One email per release. Early access to FW/25 — 48 hours before public launch. No newsletter, no offers, no noise.",
+    "btn": "Subscribe →",
+    "note": "No spam — Unsubscribe anytime",
+    "wa_label": "Or order directly via WhatsApp",
+    "wa_btn": "Chat with Morbeus"
+  },
+  "footer": {
+    "tagline": "A small studio building a long archive. Weight, drape, and silhouette — cut in Porto, finished in Kyoto.",
+    "h_shop": "Shop",
+    "h_studio": "Studio",
+    "h_support": "Support",
+    "h_connect": "Connect",
+    "l_shop1": "FW/25 Archive",
+    "l_shop2": "Essentials",
+    "l_shop3": "Objects",
+    "l_shop4": "Gift Card",
+    "l_studio1": "Doctrine",
+    "l_studio2": "Production",
+    "l_studio3": "Repair Program",
+    "l_studio4": "Press",
+    "l_support1": "Shipping",
+    "l_support2": "Returns",
+    "l_support3": "Size Guide",
+    "l_support4": "WhatsApp",
+    "l_connect1": "Instagram",
+    "l_connect2": "TikTok",
+    "l_connect3": "Spotify",
+    "l_connect4": "+62 823-1494-8090",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies"
+  },
+  "wa": {
+    "float_tooltip": "Order via WhatsApp",
+    "order_msg": "Hi Morbeus, I'd like to order: {product}"
+  },
+  "globe": ["DRAPE", "WEIGHT", "SILHOUETTE", "RESTRAINT", "ARCHIVE", "DOCTRINE"]
+}
