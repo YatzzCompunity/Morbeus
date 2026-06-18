@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "shop": "Belanja",
+    "lookbook": "Lookbook",
+    "archive": "Arsip",
+    "doctrine": "Doktrin",
+    "bag": "Tas",
+    "whatsapp": "WhatsApp"
+  },
+  "announce": {
+    "m1": "Arsip FW/25 — Dirilis 11.14",
+    "m2": "Pesan via WhatsApp — Respons cepat",
+    "m3": "Pengiriman gratis di atas $250",
+    "m4": "Akses awal anggota — Buka Sekarang"
+  },
+  "hero": {
+    "col": "Koleksi 03",
+    "season": "Musim Gugur / Dingin 2025",
+    "released": "Dirilis",
+    "tagline": "Sebuah kajian berat, aliran, dan siluet — dibuat untuk arsip panjang, bukan musim pendek.",
+    "cta": "Masuk arsip",
+    "scroll": "Gulir untuk menjelajah"
+  },
+  "strip": {
+    "archive": "Arsip",
+    "doctrine": "Doktrin",
+    "weight": "Berat",
+    "drape": "Aliran",
+    "silhouette": "Siluet",
+    "restraint": "Kendali"
+  },
+  "shop": {
+    "sec_num": "/ 01 — Pilihan",
+    "title": "Kedatangan Baru",
+    "aside": "FW/25 — 24 potong",
+    "tag_new": "Baru",
+    "cta_wa": "Pesan via WhatsApp"
+  },
+  "products": {
+    "p1_name": "Jaket Ritsleting Kerah Berdiri",
+    "p1_sub": "Hitam — Cetak Emas",
+    "p2_name": "Jaket Ritsleting Berhood",
+    "p2_sub": "Hitam — Cetak Putih",
+    "p3_name": "Cargo Asimetris",
+    "p3_sub": "Pasir — Katun Ripstop",
+    "p4_name": "Trench Struktural",
+    "p4_sub": "Bumi — Kanvas Lilin"
+  },
+  "cube": {
+    "sec_num": "/ 02 — Enam Tampilan",
+    "h2": "Enam tampilan dari <span class='ember'>arsip</span>, di tangan Anda.",
+    "p1": "Arsip FW/25 dibangun di sekitar enam tampilan utama — masing-masing studi siluet lengkap. Seret kubus untuk memutar. Setiap sisi adalah bagian dari doktrin: berat, aliran, garis, kendali.",
+    "p2": "Fotografi oleh studio Morbeus. Pakaian dipotong di Porto, diselesaikan di Kyoto.",
+    "drag": "Seret",
+    "rotate": "Putar kubus",
+    "release": "Lepas",
+    "auto": "Putar otomatis lanjut",
+    "faces": "6 sisi",
+    "looks": "Tampilan FW/25"
+  },
+  "manifesto": {
+    "sec_num": "/ 03 — Doktrin",
+    "h2": "Berat atas permukaan. Aliran atas dekorasi.",
+    "founded": "Didirikan",
+    "releases": "Rilis",
+    "releases_val": "03 per tahun",
+    "production": "Produksi",
+    "b1_h": "Tanpa musim. Hanya arsip.",
+    "b1_p": "Morbeus merilis tiga koleksi per tahun. Setiap koleksi masuk arsip permanen — tidak ada yang didiskon, tidak ada yang dihentikan. Potongan yang Anda beli hari ini adalah potongan yang masih kami potong di 2030.",
+    "b2_h": "Kain berat, jahitan terkunci.",
+    "b2_p": "Kami bekerja dengan fleece 480 GSM, jersey 320 GSM, kanvas lilin 14 oz. Jahitan di-flatlock atau jahit tiga kali. Perangkat keras dari kuningan padat, dari satu pengecoran di Birmingham.",
+    "b3_h": "Tanpa logo. Hanya siluet.",
+    "b3_p": "Anda tidak akan menemukan wordmark di luar pakaian Morbeus. Potongan adalah tanda tangan. Berat adalah bukti. Jika Anda tahu, Anda tahu — dan jika tidak, potongan tetap berfungsi.",
+    "b4_h": "Dibuat untuk bertahan melebihi siklus tren.",
+    "b4_p": "Setiap pakaian dinilai untuk penyusutan lebih dari 50 cucian. Pola ditinjau tahunan. Jika potongan gagal dalam lima tahun, kami perbaiki — tanpa pertanyaan, tanpa struk, tanpa biaya."
+  },
+  "doctrine": {
+    "sec_num": "/ 04 — Leksikon",
+    "h2": "Enam kata yang kami <span class='ember'>potong</span>.",
+    "p1": "Setiap potongan Morbeus diukur terhadap enam prinsip. Bukan slogan — alat. Jika pakaian tidak bisa menjawab semua enam, ia tidak meninggalkan studio.",
+    "p2": "Aliran. Berat. Siluet. Kendali. Arsip. Doktrin. Kata-kata berputar di samping Anda — lambat, sabar, seperti cara kami bekerja."
+  },
+  "lookbook": {
+    "sec_num": "/ 05 — Lookbook",
+    "title": "FW/25 — Dalam Bingkai",
+    "aside": "Difoto di Porto",
+    "l1": "Hoodie Berat<br>+ Celana Lebar",
+    "l2": "Trench Struktural<br>Bumi — Kanvas Lilin",
+    "l3": "Kaos Boxy<br>Hitam Cucian",
+    "l4": "Balaclava Rajut<br>Wol Arang",
+    "l5": "Cargo Asimetris<br>Pasir — Ripstop",
+    "l6": "Mantel Arsip<br>Tulang — 640 GSM",
+    "l7": "Siluet Berlapis<br>Set Arsip Penuh"
+  },
+  "collections": {
+    "sec_num": "/ 06 — Arsip",
+    "title": "Koleksi",
+    "aside": "Tiga terbuka — Satu mendatang",
+    "c1_l": "Saat Ini",
+    "c1_c": "24 potong",
+    "c1_h": "Arsip<br>FW/25",
+    "c1_cta": "Masuk",
+    "c2_l": "Permanen",
+    "c2_c": "18 potong",
+    "c2_h": "Esensial<br>01–18",
+    "c2_cta": "Masuk",
+    "c3_l": "Rilis 02.26",
+    "c3_c": "12 potong",
+    "c3_h": "Objek<br>/ Aksesori",
+    "c3_cta": "Beri tahu saya"
+  },
+  "newsletter": {
+    "sec_num": "/ 07 — Keanggotaan",
+    "h2": "Gabung daftar <span class='ember'>arsip</span>.",
+    "p": "Satu email per rilis. Akses awal ke FW/25 — 48 jam sebelum peluncuran publik. Tanpa newsletter, tanpa penawaran, tanpa kebisingan.",
+    "btn": "Berlangganan →",
+    "note": "Tanpa spam — Berhenti berlangganan kapan saja",
+    "wa_label": "Atau pesan langsung via WhatsApp",
+    "wa_btn": "Chat dengan Morbeus"
+  },
+  "footer": {
+    "tagline": "Studio kecil membangun arsip panjang. Berat, aliran, dan siluet — dipotong di Porto, diselesaikan di Kyoto.",
+    "h_shop": "Belanja",
+    "h_studio": "Studio",
+    "h_support": "Dukungan",
+    "h_connect": "Terhubung",
+    "l_shop1": "Arsip FW/25",
+    "l_shop2": "Esensial",
+    "l_shop3": "Objek",
+    "l_shop4": "Kartu Hadiah",
+    "l_studio1": "Doktrin",
+    "l_studio2": "Produksi",
+    "l_studio3": "Program Perbaikan",
+    "l_studio4": "Pers",
+    "l_support1": "Pengiriman",
+    "l_support2": "Pengembalian",
+    "l_support3": "Panduan Ukuran",
+    "l_support4": "WhatsApp",
+    "l_connect1": "Instagram",
+    "l_connect2": "TikTok",
+    "l_connect3": "Spotify",
+    "l_connect4": "+62 823-1494-8090",
+    "privacy": "Privasi",
+    "terms": "Syarat",
+    "cookies": "Cookie"
+  },
+  "wa": {
+    "float_tooltip": "Pesan via WhatsApp",
+    "order_msg": "Hai Morbeus, saya ingin memesan: {product}"
+  },
+  "globe": ["ALIRAN", "BERAT", "SILUET", "KENDALI", "ARSIP", "DOKTRIN"]
+}
